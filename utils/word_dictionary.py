@@ -1,6 +1,13 @@
 # ========================================
 # DISTANCE DICTIONARY - Maps words/phrases to unique distance sequences
 # ========================================
+
+# 1 distance = Ponctuation simple
+# 2 distances = Mots courts/fréquents (80% des cas)
+# 3 distances = Mots moyens/moins fréquents
+# 4-5 distances = Contractions/mots rares
+
+
 WORD_DICTIONARY = {
     # Articles & determiners
     "a": [22, 28],
